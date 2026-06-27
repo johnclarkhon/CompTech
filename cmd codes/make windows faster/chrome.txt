@@ -1,0 +1,2 @@
+> remove extensions
+> auto delete browsing history

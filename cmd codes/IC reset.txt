@@ -1,0 +1,11 @@
+Windows prefered;
+netsh winsock reset
+netsh int ip reset
+ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+
+Critical:
+netsh int ip reset reset.txt
+netsh winsock reset
+netsh advfirewall reset

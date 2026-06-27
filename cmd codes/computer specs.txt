@@ -1,0 +1,11 @@
+Maximum RAM capacity:
+wmic memphysical get maxcapacity
+
+Motherboard Model:
+wmic csproduct get name,identifyingnumber,uuid
+
+Power Efficiency Diagnostics Report:
+powercfg -energy
+
+wifi capability:
+netsh wlan show all

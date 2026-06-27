@@ -1,0 +1,50 @@
+> cd/
+> attrib -r -a -s -h *.* 
+
+virus names: autorun.inf, New Folder.exe
+
+> del [file name]
+
+
+
+
+O-T-H-E-R-S:
+
+CHECK DISK:
+> CHKDSK
+
+CHECK UPDATES:
+
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -SignatureUpdate
+
+REMOVE UPDATES:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -RemoveDefinitions -All
+
+QUICK VIRUS SCAN:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Scan -ScanType 1
+
+or
+
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Scan -ScanType 2
+
+ANTIVIRUS SCAN:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Scan -ScanType 3 -File C:\file\or\folder\path
+
+SCAN WITHOUT TIMEOUT:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Scan -ScanType 3 -File C:\your\folder\or\file\path -Timeout 1
+
+BOOTSECTOR MALWARE SCAN:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Scan -ScanType -BootSectorScan
+
+RESTORE QUARATINED ITEMS:
+> cd C:\ProgramData\Microsoft\Windows Defender\Platform\4.18*
+> MpCmdRun -Restore -ListAll
+> MpCmdRun -Restore -Name ITEM-NAME
+> MpCmdRun -Restore -Name ITEM-NAME -FilePath PATH\TO\RESTORE
